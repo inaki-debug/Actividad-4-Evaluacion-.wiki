@@ -18,68 +18,15 @@
 
 ### A1
 
-/ cos(th1(t)), -sin(th1(t)), 0,  0 \
-
-|                                  |
-
-| sin(th1(t)),  cos(th1(t)), 0,  0 |
-
-|                                  |
-
-|      0,            0,      1, l1 |
-
-|                                  |
-
-\      0,            0,      0,  1 /
-
+<img width="309" height="153" alt="image" src="https://github.com/user-attachments/assets/d94c33ef-1035-40b1-a164-dd4f35187cb2" />
 
 ### A2
 
-/  0, 0, 1,   0   \
-|                 |
-|  0, 1, 0,   0   |
-|                 |
-| -1, 0, 0, l2(t) |
-|                 |
-\  0, 0, 0,   1   /
-
 ### A3
-
-/ 1, 0, 0,   0   \
-|                |
-| 0, 1, 0,   0   |
-|                |
-| 0, 0, 1, l2(t) |
-|                |
-\ 0, 0, 0,   1   /
 
 ## Vector de velocidades lineales
 
-/ ________               _________                   \
-|  d                      d                          |
-| -- l3(t) cos(th1(t)) - -- th1(t) sin(th1(t)) l2(t) |
-| dt                     dt                          |
-|                                                    |
-| ________               _________                   |
-|  d                      d                          |
-| -- l3(t) sin(th1(t)) + -- th1(t) cos(th1(t)) l2(t) |
-| dt                     dt                          |
-|                                                    |
-|                      ________                      |
-|                       d                            |
-|                      -- l2(t)                      |
-\                      dt                            /
-
 ## Vector de velocidades angulares
-
-/     0     \
-|           |
-|     0     |
-|           |
-| _________ |
-|  d        |
-| -- th1(t) |
-\ dt        /
 
 
 
