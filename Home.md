@@ -62,6 +62,35 @@
 * Traslación positiva de l4*sin(θ4) en x4
 * Traslación negativa de l4*cos(θ4) en y4
 
+## Matrices de transformación locales
+
+### A0
+<img width="300" height="128" alt="image" src="https://github.com/user-attachments/assets/44989fa2-e0af-4b4e-93eb-6de912edbd2d" />
+
+### A1
+<img width="405" height="131" alt="image" src="https://github.com/user-attachments/assets/852151dd-e3dd-4dfb-bc64-52dd45ede05f" />
+
+### A2
+<img width="411" height="130" alt="image" src="https://github.com/user-attachments/assets/c0caaaef-0fab-4824-af08-0723c42c51fe" />
+
+### A3
+<img width="304" height="125" alt="image" src="https://github.com/user-attachments/assets/253d6b3c-5dd7-40a0-baa9-24cd0c3d5338" />
+
+### A4
+<img width="423" height="134" alt="image" src="https://github.com/user-attachments/assets/b13b4819-74d1-4bdf-b942-8f1282d55408" />
+
+### A5
+<img width="296" height="132" alt="image" src="https://github.com/user-attachments/assets/63230efe-2d3e-4c1d-bafa-f1940a605a58" />
+
+## Vector de velocidades lineales
+<img width="1399" height="723" alt="image" src="https://github.com/user-attachments/assets/7ad01c84-dd25-45c7-9e2d-0d11c7e7bff5" />
+
+<img width="543" height="581" alt="image" src="https://github.com/user-attachments/assets/63d48295-e46e-436f-9ce7-85090ff6f11d" />
+
+## Vector de velocidades angulares
+<img width="1047" height="777" alt="image" src="https://github.com/user-attachments/assets/df4e7d2e-c047-4a22-9aed-e8bf13ca450c" />
+
+
 
 
 
