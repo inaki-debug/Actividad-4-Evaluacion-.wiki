@@ -2,6 +2,9 @@
 
 ## Transformaciones
 
+![WhatsApp Image 2026-03-03 at 18 42 04](https://github.com/user-attachments/assets/0b91ee3a-feff-4513-8bfa-c43d0f094e04)
+
+
 ### 1 a 2
 * Rotación alrededor de z1 evaluado en θ1
 * Traslación en z1 de l1
@@ -38,6 +41,9 @@
 # Ejercicio 2
 
 ## Transformaciones
+
+![WhatsApp Image 2026-03-03 at 18 42 46](https://github.com/user-attachments/assets/3e41c137-259b-4eb8-ab8a-0992751c8a1e)
+
 
 ### A0 a A1
 * Rotación positiva de 90° alrededor de y0
